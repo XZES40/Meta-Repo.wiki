@@ -1,0 +1,4 @@
+# OSU CS Capstone Group 40 (XZES40)
+
+Thank you for visiting our Organization Wiki.
+Here we will post updates about our project.
