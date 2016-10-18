@@ -15,11 +15,11 @@
 
 ## Spring Updates
 
-[wk3]: update_week3.md
-[wk4]: update_week4.md
-[wk5]: update_week5.md
-[wk6]: update_week6.md
-[wk7]: update_week7.md
-[wk8]: update_week8.md
-[wk9]: update_week9.md
-[wk10]: update_week10.md
+[wk3]: 2016-10-14.md
+[wk4]:
+[wk5]:
+[wk6]:
+[wk7]:
+[wk8]:
+[wk9]:
+[wk10]:
