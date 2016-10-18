@@ -3,7 +3,6 @@
 ## Fall Updates
 
 - [Week 3][fwk3]
-<!--
 - [Week 4][fwk4]
 - [Week 5][fwk5]
 - [Week 6][fwk6]
@@ -33,10 +32,8 @@
 - [Week 8][swk8]
 - [Week 9][swk9]
 - [Week 10][swk10]
--->
 
 [fwk3]: 2016-10-14.md
-<!--
 [fwk4]: #
 [fwk5]: #
 [fwk6]: #
@@ -64,4 +61,3 @@
 [swk8]: #
 [swk9]: #
 [swk10]: #
--->
