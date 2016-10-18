@@ -1,7 +1,5 @@
 # Updates
 
----
-
 ## Fall Updates
 
 - [Week 3][wk3]
@@ -13,11 +11,7 @@
 - [Week 9][wk9]
 - [Week 10][wk10]
 
----
-
 ## Winter Updates
-
----
 
 ## Spring Updates
 
