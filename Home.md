@@ -7,4 +7,4 @@ Here we will post updates about our project.
 
 ### Fall Updates
 
-- [Week 3](2016-10-14.md)
+- [Week 3](2016-10-14)
