@@ -2,8 +2,10 @@
 
 ## Fall Updates
 
+- [Week 3][wk3]
+
 ## Winter Updates
 
 ## Spring Updates
 
-[fall]: fall.md
+[wk3]: update_week3.md
