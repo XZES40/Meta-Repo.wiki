@@ -8,3 +8,4 @@ Here we will post updates about our project.
 ### Fall Updates
 
 - [Week 3](2016-10-14)
+- [Week 4](2016-10-21)
