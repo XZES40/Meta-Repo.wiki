@@ -12,3 +12,4 @@ Here we will post updates about our project.
 - [Week 5](2016-10-28)
 - [Week 6](2016-11-04)
 - [Week 7](2016-11-11)
+- [Week 8](2016-11-18)
