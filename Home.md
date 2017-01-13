@@ -17,3 +17,5 @@ Here we will post updates about our project.
 - [Week 10](2016-12-02)
 
 ### Winter Updates
+
+- [Week 1](2017-01-13) (Spooky Friday the 13th!)
