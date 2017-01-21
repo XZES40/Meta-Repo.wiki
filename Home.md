@@ -19,3 +19,12 @@ Here we will post updates about our project.
 ### Winter Updates
 
 - [Week 1](2017-01-13) (Spooky Friday the 13th!)
+- [Week 2](2017-01-20)
+- [Week 3](2017-01-27)
+- [Week 4](2017-02-03)
+- [Week 5](2017-02-10)
+- [Week 6](2017-02-17)
+- [Week 7](2017-02-24)
+- [Week 8](2017-03-03)
+- [Week 9](2017-03-10)
+- [Week 10](2017-03-17)
