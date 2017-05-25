@@ -39,5 +39,3 @@ Here we will post updates about our project.
 - [Week 6](2017-05-12)
 - [Week 7](2017-05-19)
 - [Week 8](2017-05-26)
-- [Week 9](2017-06-02)
-- [Week 10](2017-06-09)
